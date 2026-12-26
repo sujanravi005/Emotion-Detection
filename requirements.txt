@@ -1,0 +1,10 @@
+tensorflow
+keras
+opencv-python
+numpy
+pillow
+h5py
+streamlit
+librosa
+sounddevice
+scipy
